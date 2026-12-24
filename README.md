@@ -1,14 +1,16 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="header.svg">
   <source media="(prefers-color-scheme: light)" srcset="header-light.svg">
-  <img src="header.svg" width="100%" alt="TuBeErKuL3z · Софт, игры и инструменты">
+  <img src="header.svg" width="100%" alt="TuBeErKuL3z">
 </picture>
 
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/desk.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/desk-light.svg">
-  <img src="profile/desk.svg" width="100%" alt="Обо мне. Привет, меня зовут Альберт!">
+  <img src="profile/desk.svg" width="600" alt="Обо мне. Привет, меня зовут Альберт!">
 </picture>
+</p>
 
 <p align="center">Я студент 4 курса по специальности «Информационные системы и программирование». Пишу софт для автоматизации игровых процессов и ботов. Сейчас изучаю разработку ПО и углубляю свои навыки в программировании.</p>
 
@@ -95,9 +97,9 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/city-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/city-light.svg">
-  <img src="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/city-dark.svg" width="100%" alt="Город и календарь активности GitHub">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/output/city-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/output/city-light.svg">
+  <img src="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/output/city-dark.svg" width="100%" alt="Город и календарь активности GitHub">
 </picture>
 
 <picture>

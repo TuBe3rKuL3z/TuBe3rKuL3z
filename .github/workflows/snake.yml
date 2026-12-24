@@ -32,50 +32,25 @@ jobs:
 
           # Define the output files and their configurations
           outputs: |
-            dist/github-snake.svg?color_snake=%23b3ff5c&color_dots=%23161b22,%231a3d5c,%23316b9e,%237db1c7,%23a4f5e9
+            dist/github-snake.svg?color_snake=%23288241&color_dots=%23e6edf2,%23b2ddeb,%2372b0ce,%23316b9e,%23164b7b
             dist/github-snake-dark.svg?color_snake=%23b3ff5c&color_dots=%23161b22,%231a3d5c,%23316b9e,%237db1c7,%23a4f5e9
             dist/ocean.gif?color_snake=%23b3ff5c&color_dots=%23161b22,%231a3d5c,%23316b9e,%237db1c7,%23a4f5e9
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      # Step 3: Apply shifting gradient and segment colors to snake SVG animation
-      - name: Apply Gradient to Snake Animation
+      # Цвета змейки для двух тем и поддержка уменьшенного движения.
+      - name: Style the snake
         run: |
-          sudo chown -R $USER:$USER dist || true
-          python3 -c '
-          import glob
-
-          for path in glob.glob("dist/*.svg"):
-              try:
-                  with open(path, "r", encoding="utf-8") as f:
-                      content = f.read()
-
-                  # Inject linearGradient with animated shifting stops
-                  grad = (
-                      "<defs><linearGradient id=\"snake-gradient\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\">"
-                      "<stop offset=\"0%\" stop-color=\"#3e9e4f\"><animate attributeName=\"stop-color\" values=\"#3e9e4f;#89cf78;#b3ff5c;#3e9e4f\" dur=\"4s\" repeatCount=\"indefinite\"/></stop>"
-                      "<stop offset=\"50%\" stop-color=\"#89cf78\"><animate attributeName=\"stop-color\" values=\"#89cf78;#b3ff5c;#3e9e4f;#89cf78\" dur=\"4s\" repeatCount=\"indefinite\"/></stop>"
-                      "<stop offset=\"100%\" stop-color=\"#b3ff5c\"><animate attributeName=\"stop-color\" values=\"#b3ff5c;#3e9e4f;#89cf78;#b3ff5c\" dur=\"4s\" repeatCount=\"indefinite\"/></stop>"
-                      "</linearGradient></defs>"
-                  )
-
-                  if "<defs>" not in content:
-                      content = content.replace("<desc>", grad + "<desc>", 1)
-
-                  # Apply gradient fill
-                  content = content.replace("fill:var(--cs)", "fill:url(#snake-gradient)")
-
-                  # Apply body segment colors: head (#b3ff5c) -> body (#89cf78, #65b863) -> tail (#3e9e4f)
-                  seg_css = ".s.s0{fill:#b3ff5c;filter:drop-shadow(0 0 2px #b3ff5c);}.s.s1{fill:#89cf78;}.s.s2{fill:#65b863;}.s.s3{fill:#3e9e4f;}.s.s0{"
-                  if ".s.s0{" in content and "filter:drop-shadow" not in content:
-                      content = content.replace(".s.s0{", seg_css, 1)
-
-                  with open(path, "w", encoding="utf-8") as f:
-                      f.write(content)
-                  print(f"Gradient successfully applied to {path}")
-              except Exception as e:
-                  print(f"Notice while processing {path}: {e}")
-          ' || true
+          sudo chown -R "$USER:$USER" dist
+          python3 - <<'PY'
+          from pathlib import Path
+          for f in Path("dist").glob("*.svg"):
+              svg = f.read_text(encoding="utf-8")
+              colors = ("#b3ff5c", "#89cf78", "#65b863", "#3e9e4f") if "dark" in f.name else ("#155d39", "#288241", "#3e9e4f", "#69ad59")
+              css = "".join(f".s.s{i}{{fill:{c}}}" for i, c in enumerate(colors))
+              css += "@media(prefers-reduced-motion:reduce){*{animation:none!important}}"
+              f.write_text(svg.replace("</style>", css + "</style>", 1), encoding="utf-8")
+          PY
 
       # Step 4: Deploy the generated files to the 'output' branch
       - name: Deploy to Output Branch

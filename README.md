@@ -1,51 +1,81 @@
-<br clear="both">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="header.svg">
+  <source media="(prefers-color-scheme: light)" srcset="header-light.svg">
+  <img src="header.svg" width="100%" alt="TuBeErKuL3z · Софт, игры и инструменты">
+</picture>
 
-<div align="center">
-  <img src="header.svg" width="700" height="400" alt="headertbk" />
-</div>
+<h2 align="center">Привет, меня зовут Альберт!</h2>
 
-###
+<h3 align="center">Обо мне</h3>
 
-<h1 align="center">Привет, меня зовут Альберт!</h1>
+<p align="center">Я студент 4 курса по специальности «Информационные системы и программирование». Пишу софт для автоматизации игровых процессов и ботов. Сейчас изучаю разработку ПО и углубляю свои навыки в программировании.</p>
 
-<h3 align="left">Обо мне</h3>
-
-<p align="left">Я студент 4 курса по специальности «Информационные системы и программирование». Пишу софт для автоматизации игровых процессов и ботов. Сейчас изучаю разработку ПО и углубляю свои навыки в программировании.</p>
-
-<h1></h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="tools-title.svg">
+  <source media="(prefers-color-scheme: light)" srcset="tools-title-light.svg">
+  <img src="tools-title.svg" width="100%" alt="Языки и инструменты">
+</picture>
 
 <p align="center">
-  <img src="./tools-title.svg" alt="Языки и инструменты" />
+  <strong>Языки программирования</strong><br>
+  <a href="https://learn.microsoft.com/dotnet/csharp/" title="C#"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/cs.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/cs-light.svg"><img src="profile/tech/cs.svg" width="62" alt="C#"></picture></a>
+  <a href="https://isocpp.org/" title="C++"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/cpp.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/cpp-light.svg"><img src="profile/tech/cpp.svg" width="62" alt="C++"></picture></a>
+  <a href="https://www.python.org/" title="Python"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/python.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/python-light.svg"><img src="profile/tech/python.svg" width="62" alt="Python"></picture></a>
+  <a href="https://www.java.com/" title="Java"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/java.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/java-light.svg"><img src="profile/tech/java.svg" width="62" alt="Java"></picture></a>
+  <a href="https://kotlinlang.org/" title="Kotlin"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/kotlin.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/kotlin-light.svg"><img src="profile/tech/kotlin.svg" width="62" alt="Kotlin"></picture></a>
+  <a href="https://www.typescriptlang.org/" title="TypeScript"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/typescript.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/typescript-light.svg"><img src="profile/tech/typescript.svg" width="62" alt="TypeScript"></picture></a>
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript" title="JavaScript"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/javascript.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/javascript-light.svg"><img src="profile/tech/javascript.svg" width="62" alt="JavaScript"></picture></a>
 </p>
 
-<table align="center" width="100%" border="0" style="border: none; background: transparent;">
-  <!-- Верхний ряд: 2 симметричные колонки -->
-  <tr style="border: none;">
-    <td align="center" valign="top" width="50%" style="border: none; padding: 15px;">
-      <img src="./spacer.svg" width="420" height="1" alt="" />
-      <p align="center"><b>Языки программирования</b></p>
-      <p align="center"><a href="https://learn.microsoft.com/dotnet/csharp/" title="C#"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="45" height="45" alt="C#" /></a><a href="https://isocpp.org/" title="C++"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="45" height="45" alt="C++" /></a><a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="45" height="45" alt="Python" /></a><a href="https://www.java.com/" title="Java"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="45" height="45" alt="Java" /></a><a href="https://kotlinlang.org/" title="Kotlin"><img src="https://skillicons.dev/icons?i=kotlin&theme=dark" width="45" height="45" alt="Kotlin" /></a><a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="45" height="45" alt="TypeScript" /></a><a href="https://developer.mozilla.org/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="45" height="45" alt="JavaScript" /></a></p>
-      <br/><br/>
-      <p align="center"><b>Веб-технологии и форматы</b></p>
-      <p align="center"><a href="https://dotnet.microsoft.com/" title=".NET / ASP.NET"><img src="https://skillicons.dev/icons?i=dotnet&theme=dark" width="45" height="45" alt=".NET / ASP.NET" /></a><a href="https://nodejs.org/" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="45" height="45" alt="Node.js" /></a><a href="https://angular.dev/" title="Angular"><img src="https://skillicons.dev/icons?i=angular&theme=dark" width="45" height="45" alt="Angular" /></a><a href="https://developer.mozilla.org/docs/Web/HTML" title="HTML5"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="45" height="45" alt="HTML5" /></a><a href="https://developer.mozilla.org/docs/Web/CSS" title="CSS3"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="45" height="45" alt="CSS3" /></a></p>
-    </td>
-    <td align="center" valign="top" width="50%" style="border: none; padding: 15px;">
-      <img src="./spacer.svg" width="420" height="1" alt="" />
-      <p align="center"><b>IDE и экосистема</b></p>
-      <p align="center"><a href="https://visualstudio.microsoft.com/" title="Visual Studio"><img src="https://skillicons.dev/icons?i=visualstudio&theme=dark" width="45" height="45" alt="Visual Studio" /></a><a href="https://code.visualstudio.com/" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="45" height="45" alt="VS Code" /></a><a href="https://www.jetbrains.com/pycharm/" title="PyCharm"><img src="https://skillicons.dev/icons?i=pycharm&theme=dark" width="45" height="45" alt="PyCharm" /></a><a href="https://developer.android.com/studio" title="Android Studio"><img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" width="45" height="45" alt="Android Studio" /></a><a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="45" height="45" alt="Git" /></a><a href="https://github.com/" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="45" height="45" alt="GitHub" /></a></p>
-      <br/><br/>
-      <p align="center"><b>ОС и терминал</b></p>
-      <p align="center"><a href="https://learn.microsoft.com/windows/" title="Windows"><img src="https://skillicons.dev/icons?i=windows&theme=dark" width="45" height="45" alt="Windows" /></a><a href="https://www.kernel.org/" title="Linux"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="45" height="45" alt="Linux" /></a><a href="https://ubuntu.com/" title="Ubuntu"><img src="https://skillicons.dev/icons?i=ubuntu&theme=dark" width="45" height="45" alt="Ubuntu" /></a><a href="https://learn.microsoft.com/powershell/" title="PowerShell"><img src="https://skillicons.dev/icons?i=powershell&theme=dark" width="45" height="45" alt="PowerShell" /></a><a href="https://www.gnu.org/software/bash/" title="Bash"><img src="https://skillicons.dev/icons?i=bash&theme=dark" width="45" height="45" alt="Bash" /></a></p>
-    </td>
-  </tr>
-  <!-- Нижний ряд: Базы данных ровно по центру на всю ширину -->
-  <tr style="border: none;">
-    <td align="center" colspan="2" style="border: none; padding-top: 15px;">
-      <p align="center"><b>Базы данных</b></p>
-      <p align="center"><a href="https://www.postgresql.org/" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="45" height="45" alt="PostgreSQL" /></a><a href="https://www.sqlite.org/" title="SQLite"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="45" height="45" alt="SQLite" /></a><a href="https://learn.microsoft.com/sql/sql-server/" title="MS SQL Server"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="45" height="45" alt="MS SQL Server" style="vertical-align: middle; margin-left: 4px;" /></a></p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <strong>Веб-технологии и форматы</strong><br>
+  <a href="https://dotnet.microsoft.com/" title=".NET / ASP.NET"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/dotnet.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/dotnet-light.svg"><img src="profile/tech/dotnet.svg" width="62" alt=".NET / ASP.NET"></picture></a>
+  <a href="https://nodejs.org/" title="Node.js"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/nodejs.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/nodejs-light.svg"><img src="profile/tech/nodejs.svg" width="62" alt="Node.js"></picture></a>
+  <a href="https://angular.dev/" title="Angular"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/angular.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/angular-light.svg"><img src="profile/tech/angular.svg" width="62" alt="Angular"></picture></a>
+  <a href="https://developer.mozilla.org/docs/Web/HTML" title="HTML5"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/html.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/html-light.svg"><img src="profile/tech/html.svg" width="62" alt="HTML5"></picture></a>
+  <a href="https://developer.mozilla.org/docs/Web/CSS" title="CSS3"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/css.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/css-light.svg"><img src="profile/tech/css.svg" width="62" alt="CSS3"></picture></a>
+</p>
 
+<p align="center">
+  <strong>IDE и экосистема</strong><br>
+  <a href="https://visualstudio.microsoft.com/" title="Visual Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/visual-studio.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/visual-studio-light.svg"><img src="profile/tech/visual-studio.svg" width="62" alt="Visual Studio"></picture></a>
+  <a href="https://code.visualstudio.com/" title="VS Code"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/vscode.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/vscode-light.svg"><img src="profile/tech/vscode.svg" width="62" alt="VS Code"></picture></a>
+  <a href="https://www.jetbrains.com/pycharm/" title="PyCharm"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/pycharm.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/pycharm-light.svg"><img src="profile/tech/pycharm.svg" width="62" alt="PyCharm"></picture></a>
+  <a href="https://developer.android.com/studio" title="Android Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/android-studio.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/android-studio-light.svg"><img src="profile/tech/android-studio.svg" width="62" alt="Android Studio"></picture></a>
+  <a href="https://git-scm.com/" title="Git"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/git.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/git-light.svg"><img src="profile/tech/git.svg" width="62" alt="Git"></picture></a>
+  <a href="https://github.com/" title="GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/github.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/github-light.svg"><img src="profile/tech/github.svg" width="62" alt="GitHub"></picture></a>
+</p>
 
-![змея gif](https://raw.githubusercontent.com/TuBe3rKuL3z/TuBe3rKuL3z/refs/heads/output/github-snake-dark.svg)
+<p align="center">
+  <strong>ОС и терминал</strong><br>
+  <a href="https://learn.microsoft.com/windows/" title="Windows"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/windows.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/windows-light.svg"><img src="profile/tech/windows.svg" width="62" alt="Windows"></picture></a>
+  <a href="https://www.kernel.org/" title="Linux"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/linux.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/linux-light.svg"><img src="profile/tech/linux.svg" width="62" alt="Linux"></picture></a>
+  <a href="https://ubuntu.com/" title="Ubuntu"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/ubuntu.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/ubuntu-light.svg"><img src="profile/tech/ubuntu.svg" width="62" alt="Ubuntu"></picture></a>
+  <a href="https://learn.microsoft.com/powershell/" title="PowerShell"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/powershell.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/powershell-light.svg"><img src="profile/tech/powershell.svg" width="62" alt="PowerShell"></picture></a>
+  <a href="https://www.gnu.org/software/bash/" title="Bash"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/bash.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/bash-light.svg"><img src="profile/tech/bash.svg" width="62" alt="Bash"></picture></a>
+</p>
+
+<p align="center">
+  <strong>Базы данных</strong><br>
+  <a href="https://www.postgresql.org/" title="PostgreSQL"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/postgresql.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/postgresql-light.svg"><img src="profile/tech/postgresql.svg" width="62" alt="PostgreSQL"></picture></a>
+  <a href="https://www.sqlite.org/" title="SQLite"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/sqlite.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/sqlite-light.svg"><img src="profile/tech/sqlite.svg" width="62" alt="SQLite"></picture></a>
+  <a href="https://learn.microsoft.com/sql/sql-server/" title="MS SQL Server"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/sql-server.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/sql-server-light.svg"><img src="profile/tech/sql-server.svg" width="62" alt="MS SQL Server"></picture></a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/activity.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/activity-light.svg">
+  <img src="profile/activity.svg" width="100%" alt="Активность">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/github-snake.svg">
+  <img src="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/github-snake-dark.svg" width="100%" alt="Змейка на графике активности GitHub">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/footer.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/footer-light.svg">
+  <img src="profile/footer.svg" width="100%" alt="Исправил 1 баг — появилось 2 новых">
+</picture>

@@ -4,9 +4,11 @@
   <img src="header.svg" width="100%" alt="TuBeErKuL3z · Софт, игры и инструменты">
 </picture>
 
-<h2 align="center">Привет, меня зовут Альберт!</h2>
-
-<h3 align="center">Обо мне</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/desk.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/desk-light.svg">
+  <img src="profile/desk.svg" width="100%" alt="Обо мне. Привет, меня зовут Альберт!">
+</picture>
 
 <p align="center">Я студент 4 курса по специальности «Информационные системы и программирование». Пишу софт для автоматизации игровых процессов и ботов. Сейчас изучаю разработку ПО и углубляю свои навыки в программировании.</p>
 
@@ -27,6 +29,12 @@
   <a href="https://developer.mozilla.org/docs/Web/JavaScript" title="JavaScript"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/javascript.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/javascript-light.svg"><img src="profile/tech/javascript.svg" width="62" alt="JavaScript"></picture></a>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/divider-1.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/divider-1-light.svg">
+  <img src="profile/divider-1.svg" width="100%" alt="">
+</picture>
+
 <p align="center">
   <strong>Веб-технологии и форматы</strong><br>
   <a href="https://dotnet.microsoft.com/" title=".NET / ASP.NET"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/dotnet.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/dotnet-light.svg"><img src="profile/tech/dotnet.svg" width="62" alt=".NET / ASP.NET"></picture></a>
@@ -35,6 +43,12 @@
   <a href="https://developer.mozilla.org/docs/Web/HTML" title="HTML5"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/html.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/html-light.svg"><img src="profile/tech/html.svg" width="62" alt="HTML5"></picture></a>
   <a href="https://developer.mozilla.org/docs/Web/CSS" title="CSS3"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/css.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/css-light.svg"><img src="profile/tech/css.svg" width="62" alt="CSS3"></picture></a>
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/divider-2.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/divider-2-light.svg">
+  <img src="profile/divider-2.svg" width="100%" alt="">
+</picture>
 
 <p align="center">
   <strong>IDE и экосистема</strong><br>
@@ -46,6 +60,12 @@
   <a href="https://github.com/" title="GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/github.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/github-light.svg"><img src="profile/tech/github.svg" width="62" alt="GitHub"></picture></a>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/divider-3.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/divider-3-light.svg">
+  <img src="profile/divider-3.svg" width="100%" alt="">
+</picture>
+
 <p align="center">
   <strong>ОС и терминал</strong><br>
   <a href="https://learn.microsoft.com/windows/" title="Windows"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/windows.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/windows-light.svg"><img src="profile/tech/windows.svg" width="62" alt="Windows"></picture></a>
@@ -54,6 +74,12 @@
   <a href="https://learn.microsoft.com/powershell/" title="PowerShell"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/powershell.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/powershell-light.svg"><img src="profile/tech/powershell.svg" width="62" alt="PowerShell"></picture></a>
   <a href="https://www.gnu.org/software/bash/" title="Bash"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/tech/bash.svg"><source media="(prefers-color-scheme: light)" srcset="profile/tech/bash-light.svg"><img src="profile/tech/bash.svg" width="62" alt="Bash"></picture></a>
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/divider-4.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/divider-4-light.svg">
+  <img src="profile/divider-4.svg" width="100%" alt="">
+</picture>
 
 <p align="center">
   <strong>Базы данных</strong><br>
@@ -69,9 +95,9 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/github-snake.svg">
-  <img src="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/github-snake-dark.svg" width="100%" alt="Змейка на графике активности GitHub">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/city-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/city-light.svg">
+  <img src="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/city-dark.svg" width="100%" alt="Город и календарь активности GitHub">
 </picture>
 
 <picture>

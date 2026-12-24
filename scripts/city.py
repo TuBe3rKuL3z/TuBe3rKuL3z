@@ -171,6 +171,7 @@ def render(days, dark, today):
 
     bg, fg = (INK, "#c8e8ed") if dark else ("#f0f7fa", "#193951")
     css = """
+    @keyframes ride { from{transform:translateX(-460px)} to{transform:translateX(1000px)} }
     @keyframes cloud { 50%{transform:translateX(47px)} }
     @keyframes flash { 45%,85%{opacity:.13} }
     @keyframes puff { 0%{opacity:0} 35%{opacity:.8} 100%{opacity:0;transform:translate(24px,-42px)} }
@@ -282,6 +283,25 @@ def render(days, dark, today):
         s.append(box(x, 198, 8, 4, "#6e8295"))
     for index in range(4):
         s.append(seasonal(index, season, landscape(index, dark)))
+    # Keep the entire railway inside the street clip, above the calendar.
+    for x in range(55, 1000, 190):
+        s += [
+            box(x, 127, 4, 68, INK),
+            box(x - 8, 133, 22, 3, INK),
+            box(x, 140, 190, 2, INK),
+        ]
+    train = Path(__file__).with_name("train.svg").read_text(encoding="utf-8")
+    if not dark:
+        train = train.replace("#ffd585", "#649ec2").replace("#ccd8cd", "#fff7de")
+    s.append(
+        moving(
+            '<g transform="translate(0 156) scale(2)">' + train + "</g>",
+            "ride",
+            17,
+            -7,
+            "steps(1460)",
+        )
+    )
     s += [
         box(89, 148, 5, 64, INK),
         box(83, 137, 17, 31, INK),

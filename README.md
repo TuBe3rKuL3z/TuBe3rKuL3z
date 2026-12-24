@@ -97,9 +97,9 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/city-dark.svg?v=seasons">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/city-light.svg?v=seasons">
-  <img src="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/city-dark.svg?v=seasons" width="100%" alt="Город и календарь активности GitHub">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/city-dark.svg?v=city-rail">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/city-light.svg?v=city-rail">
+  <img src="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/city-dark.svg?v=city-rail" width="100%" alt="Город и календарь активности GitHub">
 </picture>
 
 <p align="center">

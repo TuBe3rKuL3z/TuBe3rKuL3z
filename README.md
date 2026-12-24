@@ -97,15 +97,15 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/output/city-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/output/city-light.svg">
-  <img src="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/output/city-dark.svg" width="100%" alt="Город и календарь активности GitHub">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/city-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/city-light.svg">
+  <img src="https://raw.githubusercontent.com/TuBeErKuL3z/TuBeErKuL3z/refs/heads/output/city-dark.svg" width="100%" alt="Город и календарь активности GitHub">
 </picture>
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/footer.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/footer-light.svg">
-  <img src="profile/footer.svg" width="560" alt="Исправил 1 баг — появилось 2 новых">
+  <img src="profile/footer.svg" width="100%" alt="Исправил 1 баг — появилось 2 новых">
 </picture>
 </p>

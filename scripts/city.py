@@ -1,7 +1,6 @@
 """Build the two GitHub profile city images using only Python's standard library."""
 
 import json
-import math
 import os
 import random
 from datetime import date, timedelta
@@ -100,75 +99,19 @@ def tree(x, season, rng):
 
 
 CYCLE = 52
-START_X = -30
-END_X = 1100
-PHASE = -9
 
 
-def season_css(start, weeks):
-    """Match the midpoint of each season transition to the first day of its month."""
-    frames = [(0, None)]
-    previous = start.month % 12 // 3
-    for i in range(weeks * 7):
-        current = (start + timedelta(days=i)).month % 12 // 3
-        if current == previous:
-            continue
-        x = 49 + 17 * i / 7 - 24  # The nose leads the carriage centre.
-        pct = 100 * (x - START_X) / (END_X - START_X)
-        frames.extend([(pct - 1.4, previous), (pct + 1.4, current)])
-        previous = current
-    frames[0] = (0, start.month % 12 // 3)
-    # The train is off-screen during the return to the first month.
-    frames.extend([(96, previous), (100, frames[0][1])])
-    css = []
-    for season in range(4):
-        keys = "".join(
-            f"{pct:.3f}%{{opacity:{int(value == season)}}}" for pct, value in frames
-        )
-        css.append(f"@keyframes season{season}{{{keys}}}")
-        css.append(
-            f".s{season}{{animation:season{season} {CYCLE}s linear {PHASE}s infinite}}"
-        )
+def season_css(current):
+    """Start with the current season and crossfade every quarter cycle."""
+    css = ["@keyframes weather{0%,22%{opacity:1}25%,97%{opacity:0}100%{opacity:1}}"]
+    for index in range(4):
+        delay = -((current - index) % 4) * CYCLE // 4
+        css.append(f".s{index}{{animation:weather {CYCLE}s linear {delay}s infinite}}")
     return "".join(css)
 
 
 def seasonal(index, current, body):
     return f'<g class="s{index}" opacity="{int(index == current)}">{body}</g>'
-
-
-def train_route(dark):
-    """Move each car along the same gentle curves, leaving the grid intact."""
-    train = Path(__file__).with_name("train.svg").read_text(encoding="utf-8")
-    if not dark:
-        train = train.replace("#ffd585", "#649ec2").replace("#ccd8cd", "#fff7de")
-    pieces = [
-        '<defs><g id="express">'
-        + train
-        + '</g><clipPath id="track"><rect x="48" y="255" width="926" height="122"/></clipPath></defs>',
-        '<g clip-path="url(#track)">',
-    ]
-    css = []
-    for car in range(3):
-        frames = []
-        for step in range(101):
-            x = START_X + (END_X - START_X) * step / 100 - car * 52
-            angle = (x - 57) * math.pi / 272
-            y = 316 + 32 * math.sin(angle)
-            tilt = math.degrees(math.atan(32 * math.pi / 272 * math.cos(angle)))
-            frames.append(
-                f"{step}%{{transform:translate({x:.1f}px,{y:.1f}px) rotate({tilt:.1f}deg)}}"
-            )
-        css.append(f"@keyframes car{car}{{{''.join(frames)}}}")
-        # The source sprite contains three cars, with the cab at the right.
-        sprite = f'<svg x="-27" y="-15" width="54" height="28" preserveAspectRatio="none" viewBox="{(2 - car) * 75} -6 75 26" overflow="hidden"><use href="#express"/></svg>'
-        if car == 0:
-            sprite += box(24, 4, 3, 2, "#fff9a6")
-        if car < 2:
-            sprite = box(-31, 4, 9, 3, "#142435") + sprite
-        pieces.append(
-            f'<g class="car" style="transform:translate({218 - 52 * car}px,316px);animation:car{car} {CYCLE}s linear {PHASE}s infinite">{sprite}</g>'
-        )
-    return "<style>" + "".join(css) + "</style>" + "".join(pieces) + "</g>"
 
 
 def landscape(index, dark):
@@ -239,7 +182,7 @@ def render(days, dark, today):
     s = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="418" viewBox="0 0 1000 418">',
         "<title>Город активности GitHub</title>",
-        f"<style>{css}{season_css(start, weeks)}</style>",
+        f"<style>{css}{season_css(season)}</style>",
         '<defs><linearGradient id="sky" x2="0" y2="1">',
         *(
             f'<stop offset="{i / 2}" stop-color="{color}"/>'
@@ -384,7 +327,6 @@ def render(days, dark, today):
             box(423 + i * 32, 389, 14, 14, blue[i]),
             box(437 + i * 32, 389, 14, 14, green[i]),
         ]
-    s.append(train_route(dark))
     return "\n".join(s + ["</g></g></svg>"])
 
 
